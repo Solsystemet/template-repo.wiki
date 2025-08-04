@@ -1,1 +1,1 @@
-Welcome to the template-repo wiki!
+Wiki home page.
