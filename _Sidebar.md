@@ -3,7 +3,12 @@
 <details>
 <summary>Process</summary>
 
-* [Branches](Branches)
+* <details>
+  <summary>Git</summary>
+
+  * [Branches](Branches)
+
+  </details>
 
 </details>
 
