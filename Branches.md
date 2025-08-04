@@ -32,24 +32,45 @@ graph LR;
 ```
 
 # Branch Types
-## Enviroment branches
+Below is the diffrent types of branches with descriptions and naming convensions. 
+
+## Enviroment Branches
+These are branches that are always active. All branches here should be bug free.
+
 ### Prod
-The code is ready to deploy, and SHOULD be bug free
+The code is ready to deploy.
+
 ### Dev
-This is the primary development branch, where code changed rapidly, and is merged in from other branches
+This is the primary development branch, where code changed rapidly, and is merged in to other branches.
 
-## Feature
-This type of branch is used when adding a new feature.
-### If merged to **Develop**.
-- Naming: feat/{issueid}-{branch name}
+## Change Branches
+Change branches is where the code changes before a PR is made. Each change branch type has a abbreviation. The naming convention for these branches are:
 
-### If merged to an **Epic**
-- Naming: feat/{epic}/{issue id}-{branchname}
+{change branch abbreviation}/{change branch id}-{change branch name}
 
-## Fix
-This type of branch is used when fixing a feature, such as a bug or refactoring some code
-### If merged to **Develop**.
-- Naming: fix/{issueid}-{branch name}
+### Feature
+This type of branch is used when adding a new feature. 
 
-### If merged to an **Epic**
-- Naming: fix/{epic}/{issue id}-{branchname}
+_Abbreviation: feat_
+
+### Fix
+This type of branch is used when fixing a bug.
+
+_Abbreviation: fix_
+
+### Refactor
+This type of branch is used when eliminating technical debt.
+
+_Abbreviation: refac_
+
+## Epic Branches
+Epic branches is for when there are major changes or additions to the code base, where there may be a need for multiple developers to work on the same code. When working in a epic branch task braches are made with the epic branch as the source.
+
+### Naming Convensions
+The format of the epic branch name is:
+
+epic/{epic id}-{epic name}
+
+For change branches with the epic as source the name is as follows:
+
+{task type abbreviation}/{epic id}-{epic name}/{change branch id}-{change branch name}
