@@ -20,5 +20,3 @@ This type of branch is used when fixing a feature, such as a bug or refactoring 
 
 ### If merged to an **Epic**
 - Naming: fix/{epic}/{issue id}-{branchname}
-
-# Naming Conversion
