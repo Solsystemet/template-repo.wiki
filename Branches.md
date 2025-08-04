@@ -1,4 +1,4 @@
-This page describes how branches are used in this repocitory. Below is a diagram describing the workflow of merging and makeing pr from and to different branches:
+This page describes how branches are used in this repository. Below is a diagram describing the workflow of merging and making pr from and to different branches:
 
 ```mermaid
 graph LR;
@@ -32,9 +32,9 @@ graph LR;
 ```
 
 # Branch Types
-Below is the diffrent types of branches with descriptions and naming convensions. 
+Below is the different types of branches with descriptions and naming conventions. 
 
-## Enviroment Branches
+## Environment Branches
 These are branches that are always active. All branches here should be bug free.
 
 ### Prod
@@ -64,9 +64,9 @@ This type of branch is used when eliminating technical debt.
 _Abbreviation: refac_
 
 ## Epic Branches
-Epic branches is for when there are major changes or additions to the code base, where there may be a need for multiple developers to work on the same code. When working in a epic branch task braches are made with the epic branch as the source.
+Epic branches is for when there are major changes or additions to the code base, where there may be a need for multiple developers to work on the same code. When working in a epic branch, change branches are made with the epic branch as the source.
 
-### Naming Convensions
+### Naming Conventions
 The format of the epic branch name is:
 
 epic/{epic id}-{epic name}
