@@ -1,5 +1,5 @@
 # Branch Types
-##Enviroment branches
+## Enviroment branches
 ### Prod
 The code is ready to deploy, and SHOULD be bug free
 ### Dev
