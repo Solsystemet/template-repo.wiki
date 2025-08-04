@@ -73,4 +73,4 @@ epic/{epic id}-{epic name}
 
 For change branches with the epic as source the name is as follows:
 
-{task type abbreviation}/{epic id}-{epic name}/{change branch id}-{change branch name}
+{change branch abbreviation}/{epic id}-{epic name}/{change branch id}-{change branch name}
